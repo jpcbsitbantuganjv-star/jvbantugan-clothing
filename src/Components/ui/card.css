@@ -1,0 +1,77 @@
+.card-container {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.image-wrapper {
+    width: 100%;
+    height: 280px; /* Forced height para siguradong visible */
+    position: relative;
+    background-color: #f0f0f0; /* Fallback color */
+}
+
+.card-image {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important; /* Pinupuno ang container */
+    display: block !important;
+}
+
+/* Sale Tag Style */
+.sale-tag {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: #ff4d4d; /* Brand Red */
+    color: white;
+    padding: 5px 12px;
+    font-size: 0.75rem;
+    font-weight: 900;
+    border-radius: 5px;
+    z-index: 5;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.add-to-cart {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: white;
+    border: 1px solid #ddd;
+    padding: 5px 10px;
+    font-size: 0.6rem;
+    font-weight: 800;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.card-content {
+    padding: 15px;
+}
+
+.category {
+    color: #ff4d4d;
+    font-size: 0.7rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.title {
+    margin: 5px 0;
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.price {
+    font-weight: 900;
+    font-size: 1.2rem;
+}
+
+.reviews {
+    font-size: 0.8rem;
+    color: #888;
+    margin-left: 10px;
+}
